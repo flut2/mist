@@ -9,7 +9,7 @@
     },
     .dependencies = .{
         .freetype = .{
-            .url = "https://download.savannah.gnu.org/releases/freetype/freetype-2.14.3.tar.gz",
+            .url = "https://downloads.sourceforge.net/project/freetype/freetype2/2.14.3/freetype-2.14.3.tar.gz",
             .hash = "N-V-__8AAJo-LAHFNfa0p0oMQqmwlBEAZMOeo03azXgrKLTT",
         },
     },
